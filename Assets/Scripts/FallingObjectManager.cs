@@ -79,7 +79,7 @@ public class FallingObjectManager : MonoBehaviour
     private void ActualizarTextoPuntuacion()
     {
         if (puntuacionTexto != null)
-            puntuacionTexto.text = "Puntos: " + puntuacion;
+            puntuacionTexto.text = puntuacion.ToString();
     }
 
     public GameObject GetContenedorCorrecto()
